@@ -15,8 +15,8 @@ jobs:
 
       - name: Extract Android project ZIP
         run: |
-          unzip -qo Fhrydl-Market-Android-Offline.zip -d extracted
-          cp -rf extracted/Fhrydl-Market-Android-Offline/* .
+          unzip -qo Fhrydl-Market-Android.zip -d extracted
+          cp -rf extracted/Fhrydl-Market-Android/* .
           rm -rf extracted
 
       - name: Patch project (Android 5 to 16 & clean naming)
