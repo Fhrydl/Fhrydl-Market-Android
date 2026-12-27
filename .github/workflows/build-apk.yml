@@ -27,6 +27,7 @@ jobs:
           sed -i "s/compileSdk 34/compileSdk 36/g" app/build.gradle
           sed -i "s/targetSdk 34/targetSdk 36/g" app/build.gradle
           sed -i '/applicationIdSuffix/d' app/build.gradle
+          sed -i 's/getDefaultFile/getDefaultProguardFile/g' app/build.gradle
           # Hindari overlap status bar/navigasi (edge-to-edge Android 15-16)
           sed -i 's/android:background="#0B0E14">/android:background="#0B0E14"\n    android:fitsSystemWindows="true">/' app/src/main/res/layout/activity_main.xml
           # Pastikan WebView kompatibel dengan Android 5-6 (API 21-23)
