@@ -54,7 +54,7 @@
 ## Tautan
 
 - **Akses Web:** [fhrydl-market.vercel.app](https://fhrydl-market.vercel.app)
-- **Download APK:** [DOWNLOAD DISINI](https://github.com/Fhrydl/Fhrydl-Market-Android/actions/runs/52141145978/artifacts/17988741302)
+- **Download APK:** [DOWNLOAD DISINI](https://github.com/Fhrydl/Fhrydl-Market-Android/releases/download/v1.1.1/Fhrydl-Market.apk)
 
 <div align="center">
   <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:85D3DF,45:F5A623,100:1E1E1E&height=110&section=footer&animation=twinkling" alt="Footer" />
