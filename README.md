@@ -8,7 +8,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/Android-5.0--16-F5A623?style=for-the-badge&logo=android&logoColor=1E1E1E" alt="Android 5-16" />
-  <img src="https://img.shields.io/badge/Version-1.1.0-85D3DF?style=for-the-badge&logo=semver&logoColor=1E1E1E" alt="Version 1.1.0" />
+  <img src="https://img.shields.io/badge/Version-1.1.1-85D3DF?style=for-the-badge&logo=semver&logoColor=1E1E1E" alt="Version 1.1.1" />
   <a href="https://fhrydl-market.vercel.app">
     <img src="https://img.shields.io/badge/Web-FHRYDL%20MARKET-1E1E1E?style=for-the-badge&logo=vercel&logoColor=FFFFFF" alt="Web App" />
   </a>
@@ -40,7 +40,7 @@
 | Item | Detail |
 | :--- | :--- |
 | **Nama Aplikasi** | `Fhrydl Market` |
-| **Versi** | `1.1.0` |
+| **Versi** | `1.1.1` |
 | **Perangkat** | Android 5.0 (Lollipop) – Android 16 |
 | **Koneksi** | Membutuhkan internet untuk data pasar & akun real-time |
 

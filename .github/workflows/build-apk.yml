@@ -25,10 +25,10 @@ jobs:
           sed -i "s/compileSdk 34/compileSdk 36/g" app/build.gradle
           sed -i "s/targetSdk 34/targetSdk 36/g" app/build.gradle
           sed -i "s/minSdk 24/minSdk 21/g" app/build.gradle
-          sed -i 's/1.1.0-offline/1.1.0/g' app/build.gradle
+          sed -i 's/1.1.0-offline/1.1.1/g' app/build.gradle
           sed -i '/applicationIdSuffix/d' app/build.gradle
           sed -i 's/getDefaultFile/getDefaultProguardFile/g' app/build.gradle
-          sed -i 's/1.1-offline/1.1/g' app/src/main/java/com/fhrydl/market/MainActivity.java
+          sed -i 's/1.1-offline/1.1.1/g' app/src/main/java/com/fhrydl/market/MainActivity.java
           sed -i 's/android:background="#0B0E14">/android:background="#0B0E14"\n    android:fitsSystemWindows="true">/' app/src/main/res/layout/activity_main.xml
           python3 - << 'PY'
           p = "app/src/main/java/com/fhrydl/market/MainActivity.java"
@@ -57,7 +57,6 @@ jobs:
                       dismissSplash();
                       webView.setVisibility(View.GONE);
                       errorLayout.setVisibility(View.VISIBLE);
-                      swipeRefresh.setRefreshing(false);
                       progressBar.setVisibility(View.GONE);
                   }
               }
