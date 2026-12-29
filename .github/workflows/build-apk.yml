@@ -56,7 +56,6 @@ jobs:
                       dismissSplash();
                       webView.setVisibility(View.GONE);
                       errorLayout.setVisibility(View.VISIBLE);
-                      swipeRefresh.setRefreshing(false);
                       progressBar.setVisibility(View.GONE);
                   }
               }
