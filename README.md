@@ -9,12 +9,15 @@
 <p>
   <img src="https://img.shields.io/badge/Versi-1.2.0-F5A623?style=for-the-badge&labelColor=1E1E1E" alt="Versi 1.2.0" />
   <img src="https://img.shields.io/badge/Android-5.0--16-85D3DF?style=for-the-badge&labelColor=1E1E1E" alt="Android 5.0-16" />
-  <a href="https://github.com/Fhrydl/Fhrydl-Market-Android/actions/runs/52430118520/artifacts/18106476653">
-    <img src="https://img.shields.io/badge/Unduh-APK%20v1.2.0-1E1E1E?style=for-the-badge&labelColor=F5A623" alt="Unduh APK v1.2.0" />
-  </a>
 </p>
 
 <br />
+
+<a href="https://github.com/Fhrydl/Fhrydl-Market-Android/actions/runs/52430118520/artifacts/18106476653">
+  <img height="52" src="https://img.shields.io/badge/UNDUH%20APK-FHRYDL%20MARKET%20v1.2.0-1E1E1E?style=for-the-badge&logo=android&logoColor=1E1E1E&labelColor=F5A623" alt="Unduh APK Fhrydl Market v1.2.0" />
+</a>
+
+<br /><br />
 
 <img src="./banner.png" alt="Pratinjau Aplikasi Fhrydl Market" width="100%" />
 
@@ -66,20 +69,30 @@
 
 ## Panduan Instalasi
 
-1. Unduh file **`Fhrydl-Market.apk`** melalui tombol di bagian bawah halaman ini.
+1. Unduh file **`Fhrydl-Market.apk`** melalui tombol **UNDUH APK** di bawah.
 2. Buka file **`Fhrydl-Market.apk`** dari pengelola file atau daftar unduhan perangkat.
 3. Apabila sistem menampilkan peringatan keamanan, aktifkan izin **Instal aplikasi dari sumber tidak dikenal**.
 4. Jalankan **Fhrydl Market**, lalu masuk atau daftar akun baru.
 
 <br />
 
+## Unduh Aplikasi
+
 <div align="center">
 
+<br />
+
 <a href="https://github.com/Fhrydl/Fhrydl-Market-Android/actions/runs/52430118520/artifacts/18106476653">
-  <img src="https://img.shields.io/badge/UNDUH%20FHRYDL%20MARKET-APK%20v1.2.0-1E1E1E?style=for-the-badge&logo=android&logoColor=1E1E1E&labelColor=F5A623" alt="Unduh Fhrydl Market APK v1.2.0" />
+  <img height="58" src="https://img.shields.io/badge/DOWNLOAD%20APK-FHRYDL%20MARKET%20v1.2.0-1E1E1E?style=for-the-badge&logo=android&logoColor=1E1E1E&labelColor=F5A623" alt="Download APK Fhrydl Market v1.2.0" />
 </a>
 
 <br /><br />
+
+<a href="https://github.com/Fhrydl/Fhrydl-Market-Android/actions/runs/52430118520/artifacts/18106476653">
+  <h3>Klik di sini untuk mengunduh Fhrydl-Market.apk (v1.2.0)</h3>
+</a>
+
+<br />
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:F69E09,55:F5A623,100:1E1E1E&height=100&section=footer&animation=fadeIn" alt="Footer" />
 
