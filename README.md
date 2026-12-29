@@ -1,76 +1,86 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1E1E1E,40:F5A623,78:85D3DF,100:F5F7F8&height=200&section=header&text=FHRYDL%20MARKET&fontSize=52&fontColor=1E1E1E&fontAlignY=40&desc=MT5%20Signal%20Hub%20%E2%80%A2%20Android%20App&descSize=18&descColor=1F2328&descAlignY=63&animation=twinkling" alt="FHRYDL MARKET" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1E1E1E,45:F5A623,100:F69E09&height=180&section=header&text=FHRYDL%20MARKET&fontSize=50&fontColor=1E1E1E&fontAlignY=42&desc=MT5%20Signal%20Hub%20%7C%20Android%20Application&descSize=16&descColor=1E1E1E&descAlignY=65&animation=fadeIn" alt="FHRYDL MARKET" />
 
-<a href="https://fhrydl-market.vercel.app">
-  <img src="https://readme-typing-svg.demolab.com?font=IBM+Plex+Mono&weight=700&size=19&duration=2600&pause=900&color=1F2328&center=true&vCenter=true&width=680&lines=87+Simbol+MT5+%E2%80%A2+Sinyal+Live+%26+Analisa+Chart+AI;Kalkulator+Lot+%E2%80%A2+Kalender+News+%E2%80%A2+MT5+Cloud+24%2F7;Support+Android+5.0+s%2Fd+Android+16" alt="Typing" />
-</a>
+<br />
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Android-5.0--16-F5A623?style=for-the-badge&logo=android&logoColor=1E1E1E" alt="Android 5-16" />
-  <img src="https://img.shields.io/badge/Version-1.2.0-85D3DF?style=for-the-badge&logo=semver&logoColor=1E1E1E" alt="Version 1.2.0" />
-  <a href="https://fhrydl-market.vercel.app">
-    <img src="https://img.shields.io/badge/Web-FHRYDL%20MARKET-1E1E1E?style=for-the-badge&logo=vercel&logoColor=FFFFFF" alt="Web App" />
+<img src="https://readme-typing-svg.demolab.com?font=IBM+Plex+Mono&weight=600&size=16&duration=2800&pause=1000&color=1E1E1E&center=true&vCenter=true&width=640&height=32&lines=87+Simbol+MT5+%7C+Sinyal+Live+%26+Analisa+Chart+AI;Kalkulator+Lot+%7C+Kalender+Ekonomi+%7C+MT5+Cloud+24%2F7;Kompatibel+Android+5.0+hingga+Android+16" alt="Ringkasan Fitur" />
+
+<p>
+  <img src="https://img.shields.io/badge/Versi-1.2.0-F5A623?style=for-the-badge&labelColor=1E1E1E" alt="Versi 1.2.0" />
+  <img src="https://img.shields.io/badge/Android-5.0--16-85D3DF?style=for-the-badge&labelColor=1E1E1E" alt="Android 5.0-16" />
+  <a href="https://github.com/Fhrydl/Fhrydl-Market-Android/actions/runs/52430118520/artifacts/18106476653">
+    <img src="https://img.shields.io/badge/Unduh-APK%20v1.2.0-1E1E1E?style=for-the-badge&labelColor=F5A623" alt="Unduh APK v1.2.0" />
   </a>
 </p>
 
-<img src="./banner.png" alt="FHRYDL MARKET Preview" width="100%" />
+<br />
+
+<img src="./banner.png" alt="Pratinjau Aplikasi Fhrydl Market" width="100%" />
 
 </div>
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="Divider" />
+<br />
 
 ## Tentang Aplikasi
 
-**Fhrydl Market (Android)** adalah aplikasi Android resmi yang tersinkron penuh dengan versi web **[fhrydl-market.vercel.app](https://fhrydl-market.vercel.app)** — termasuk logo **FM** terbaru, animasi intro pembuka (`intro.webp`), tema neo-brutalist amber/hitam/cyan, serta seluruh aset dan halaman aplikasi.
+**Fhrydl Market** adalah aplikasi Android untuk memantau pergerakan pasar Forex, Emas, Crypto, Indeks, dan CFD secara real-time. Aplikasi ini menyediakan analisa grafik candlestick, sinyal berbasis AI, kalender berita ekonomi, kalkulator risiko, serta pemantauan akun MetaTrader 5 dalam satu antarmuka yang ringkas.
 
-Aplikasi ini dirancang ringan untuk memantau pasar **Forex, Emas, Crypto, Indeks, dan CFD** secara real-time, lengkap dengan analisa chart candlestick & sinyal AI, kalkulator risiko, kalender berita ekonomi, serta pemantauan akun MetaTrader 5.
+<br />
 
 ## Fitur Utama
 
-| Halaman | Ringkasan |
+| Modul | Deskripsi |
 | :--- | :--- |
-| **Login Member** | Login, Buat Akun, dan Lupa Sandi berbasis **Supabase Auth** dengan sesi tetap tersimpan. |
-| **Dashboard** | KPI (`Sinyal Aktif`, `Win Rate`, `Akurasi News`, `Simbol MT5`), Kurva Performa (Pips), Status Sesi Pasar (`WIB`), dan Sinyal Prioritas. |
-| **Sinyal Live** | Sinyal Forex, Crypto & CFD (`BUY` / `SELL` / `WAIT`) dengan filter kategori, timeframe (`M15`–`D1`), serta tombol refresh sinyal AI. |
-| **Semua Simbol MT5** | **87 simbol** dengan harga `Bid/Ask`, `Spread`, perubahan `24h %`, `RSI(14)`, tren EMA, sinyal, dan skor teknikal. |
-| **Analisa Chart & Sinyal AI** | Grafik candlestick interaktif (**Lightweight Charts**), pilihan timeframe (`M15`, `H1`, `H4`, `D1`), indikator teknikal (EMA, RSI, MACD, Bollinger Bands, Stochastic, ATR), level Pivot, dan tombol **Analisa AI** (Groq / Gemini / OpenRouter + fallback konsensus teknikal). |
-| **Kalender News** | Filter impact (`HIGH` / `MEDIUM` / `LOW`), mata uang (`USD`–`NZD`), countdown waktu rilis, dan alert berita. |
-| **Tautkan Akun MT5** | Sinkron akun MetaTrader 5 secara otomatis 24/7 (`Balance`, `Equity`, `Margin`, `Floating P/L`, dan posisi terbuka real-time) dengan dukungan webhook EA (`FhrydlBridge.mq5`). |
-| **Riwayat & Performa** | Total pips, win rate, filter hasil (`TP HIT` / `SL HIT`), dan rincian sinyal. |
-| **Kalkulator Lot & Risiko** | Hitung ukuran lot, risiko (`$`), potensi TP (`$`), dan pip value berdasarkan balance & rasio R:R. |
-| **Pengaturan, FAQ & Legal** | Preferensi timeframe default, risiko default, alert news, halaman FAQ, Syarat & Ketentuan, Persetujuan Pengguna, dan Kebijakan Privasi. |
+| **Akun Member** | Autentikasi login, pendaftaran akun baru, dan pemulihan kata sandi dengan sesi tersimpan. |
+| **Dashboard** | Ringkasan sinyal aktif, win rate, akurasi berita, kurva performa pips, sesi pasar (WIB), dan sinyal prioritas. |
+| **Sinyal Live** | Sinyal perdagangan (`BUY`, `SELL`, `WAIT`) dengan filter kategori instrumen dan timeframe (`M15` hingga `D1`). |
+| **87 Simbol MT5** | Data harga `Bid/Ask`, `Spread`, perubahan 24 jam, `RSI(14)`, tren EMA, serta skor sinyal. |
+| **Analisa Chart & AI** | Grafik candlestick interaktif, indikator teknikal (EMA, RSI, MACD, Bollinger Bands, Stochastic, ATR), level Pivot, dan fitur Analisa AI. |
+| **Kalender Ekonomi** | Jadwal rilis berita dengan filter dampak (`HIGH`, `MEDIUM`, `LOW`), mata uang (`USD`–`NZD`), hitung mundur, dan pengingat. |
+| **Koneksi Akun MT5** | Pemantauan `Balance`, `Equity`, `Margin`, `Floating P/L`, dan posisi terbuka secara real-time. |
+| **Riwayat & Performa** | Rekapitulasi total pips, win rate, filter hasil (`TP HIT`, `SL HIT`), dan rincian sinyal. |
+| **Kalkulator Lot & Risiko** | Perhitungan ukuran lot, nilai risiko (`$`), potensi target profit (`$`), dan pip value berdasarkan saldo serta rasio R:R. |
+| **Pengaturan & FAQ** | Konfigurasi timeframe default, risiko default, alert berita, dan pusat informasi penggunaan. |
 
-## Pembaruan Versi `1.2.0`
+<br />
 
-- Sinkron penuh semua aset web (`assets/logo-fm.jpg`, `assets/intro.webp`, CSS, JS, dan HTML) dari repo **[Fhrydl/Fhrydl-Market](https://github.com/Fhrydl/Fhrydl-Market)**.
-- Ikon launcher (kotak & bulat) dan splash screen diperbarui memakai logo **FM** amber (`#F69E09`) & cyan sesuai identitas web terbaru.
-- Indikator refresh bulat (`SwipeRefreshLayout`) dihapus agar tampilan halaman lebih bersih dan responsif.
-- Mendukung **Android 5.0 (Lollipop) s/d Android 16** (`minSdk 21`, `targetSdk 36`).
+## Catatan Rilis — Versi 1.2.0
 
-## Info Aplikasi
+- Pembaruan ikon aplikasi dan layar pembuka dengan identitas visual **FM** terbaru.
+- Penyederhanaan tampilan antarmuka dengan menghapus indikator refresh bulat.
+- Kompatibilitas perangkat diperluas untuk Android 5.0 (Lollipop) hingga Android 16.
 
-| Item | Detail |
+<br />
+
+## Informasi Aplikasi
+
+| Parameter | Spesifikasi |
 | :--- | :--- |
-| **Nama Aplikasi** | `Fhrydl Market` |
-| **Package ID** | `com.fhrydl.market` |
-| **Versi** | `1.2.0` |
-| **Perangkat** | Android 5.0 (Lollipop) – Android 16 |
-| **Koneksi** | Membutuhkan internet untuk data pasar live, AI signal & akun |
+| **Nama Aplikasi** | Fhrydl Market |
+| **Versi** | 1.2.0 |
+| **Sistem Operasi** | Android 5.0 (Lollipop) – Android 16 |
+| **Kebutuhan Jaringan** | Koneksi internet aktif untuk pembaruan data pasar dan sinyal |
 
-## Cara Instal di HP
+<br />
 
-1. Unduh file **`Fhrydl-Market.apk`** dari tautan di bawah.
-2. Ketuk file **`Fhrydl-Market.apk`** untuk memulai pemasangan.
-3. Jika muncul peringatan izin, aktifkan **Izinkan dari sumber ini**.
-4. Buka **Fhrydl Market** lalu login menggunakan akun Anda.
+## Panduan Instalasi
 
-## Tautan
+1. Unduh file **`Fhrydl-Market.apk`** melalui tombol di bagian bawah halaman ini.
+2. Buka file **`Fhrydl-Market.apk`** dari pengelola file atau daftar unduhan perangkat.
+3. Apabila sistem menampilkan peringatan keamanan, aktifkan izin **Instal aplikasi dari sumber tidak dikenal**.
+4. Jalankan **Fhrydl Market**, lalu masuk atau daftar akun baru.
 
-- **Akses Web:** [fhrydl-market.vercel.app](https://fhrydl-market.vercel.app)
-- **Repo Web:** [Fhrydl/Fhrydl-Market](https://github.com/Fhrydl/Fhrydl-Market)
-- **Download APK (`v1.2.0`):** [DOWNLOAD DISINI](https://github.com/Fhrydl/Fhrydl-Market-Android/actions/runs/52430118520/artifacts/18106476653)
+<br />
 
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:85D3DF,45:F5A623,100:1E1E1E&height=110&section=footer&animation=twinkling" alt="Footer" />
+
+<a href="https://github.com/Fhrydl/Fhrydl-Market-Android/actions/runs/52430118520/artifacts/18106476653">
+  <img src="https://img.shields.io/badge/UNDUH%20FHRYDL%20MARKET-APK%20v1.2.0-1E1E1E?style=for-the-badge&logo=android&logoColor=1E1E1E&labelColor=F5A623" alt="Unduh Fhrydl Market APK v1.2.0" />
+</a>
+
+<br /><br />
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:F69E09,55:F5A623,100:1E1E1E&height=100&section=footer&animation=fadeIn" alt="Footer" />
+
 </div>
