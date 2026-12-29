@@ -1,28 +1,28 @@
-&lt;div align=&quot;center&quot;&gt;
+<div align="center">
 
-&lt;img width=&quot;100%&quot; src=&quot;https://capsule-render.vercel.app/api?type=waving&amp;color=0:1E1E1E,40:F5A623,78:85D3DF,100:F5F7F8&amp;height=200&amp;section=header&amp;text=FHRYDL%20MARKET&amp;fontSize=52&amp;fontColor=1E1E1E&amp;fontAlignY=40&amp;desc=MT5%20Signal%20Hub%20%E2%80%A2%20Android%20App&amp;descSize=18&amp;descColor=1F2328&amp;descAlignY=63&amp;animation=twinkling&quot; alt=&quot;FHRYDL MARKET&quot; /&gt;
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1E1E1E,40:F5A623,78:85D3DF,100:F5F7F8&height=200&section=header&text=FHRYDL%20MARKET&fontSize=52&fontColor=1E1E1E&fontAlignY=40&desc=MT5%20Signal%20Hub%20%E2%80%A2%20Android%20App&descSize=18&descColor=1F2328&descAlignY=63&animation=twinkling" alt="FHRYDL MARKET" />
 
-&lt;a href=&quot;https://fhrydl-market.vercel.app&quot;&gt;
-  &lt;img src=&quot;https://readme-typing-svg.demolab.com?font=IBM+Plex+Mono&amp;weight=700&amp;size=19&amp;duration=2600&amp;pause=900&amp;color=1F2328&amp;center=true&amp;vCenter=true&amp;width=680&amp;lines=87+Simbol+MT5+%E2%80%A2+Sinyal+Live+%26+Analisa+Chart+AI;Kalkulator+Lot+%E2%80%A2+Kalender+News+%E2%80%A2+MT5+Cloud+24%2F7;Support+Android+5.0+s%2Fd+Android+16&quot; alt=&quot;Typing&quot; /&gt;
-&lt;/a&gt;
+<a href="https://fhrydl-market.vercel.app">
+  <img src="https://readme-typing-svg.demolab.com?font=IBM+Plex+Mono&weight=700&size=19&duration=2600&pause=900&color=1F2328&center=true&vCenter=true&width=680&lines=87+Simbol+MT5+%E2%80%A2+Sinyal+Live+%26+Analisa+Chart+AI;Kalkulator+Lot+%E2%80%A2+Kalender+News+%E2%80%A2+MT5+Cloud+24%2F7;Support+Android+5.0+s%2Fd+Android+16" alt="Typing" />
+</a>
 
-&lt;p align=&quot;center&quot;&gt;
-  &lt;img src=&quot;https://img.shields.io/badge/Android-5.0--16-F5A623?style=for-the-badge&amp;logo=android&amp;logoColor=1E1E1E&quot; alt=&quot;Android 5-16&quot; /&gt;
-  &lt;img src=&quot;https://img.shields.io/badge/Version-1.2.0-85D3DF?style=for-the-badge&amp;logo=semver&amp;logoColor=1E1E1E&quot; alt=&quot;Version 1.2.0&quot; /&gt;
-  &lt;a href=&quot;https://fhrydl-market.vercel.app&quot;&gt;
-    &lt;img src=&quot;https://img.shields.io/badge/Web-FHRYDL%20MARKET-1E1E1E?style=for-the-badge&amp;logo=vercel&amp;logoColor=FFFFFF&quot; alt=&quot;Web App&quot; /&gt;
-  &lt;/a&gt;
-&lt;/p&gt;
+<p align="center">
+  <img src="https://img.shields.io/badge/Android-5.0--16-F5A623?style=for-the-badge&logo=android&logoColor=1E1E1E" alt="Android 5-16" />
+  <img src="https://img.shields.io/badge/Version-1.2.0-85D3DF?style=for-the-badge&logo=semver&logoColor=1E1E1E" alt="Version 1.2.0" />
+  <a href="https://fhrydl-market.vercel.app">
+    <img src="https://img.shields.io/badge/Web-FHRYDL%20MARKET-1E1E1E?style=for-the-badge&logo=vercel&logoColor=FFFFFF" alt="Web App" />
+  </a>
+</p>
 
-&lt;img src=&quot;./banner.png&quot; alt=&quot;FHRYDL MARKET Preview&quot; width=&quot;100%&quot; /&gt;
+<img src="./banner.png" alt="FHRYDL MARKET Preview" width="100%" />
 
-&lt;/div&gt;
+</div>
 
-&lt;img src=&quot;https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif&quot; width=&quot;100%&quot; alt=&quot;Divider&quot; /&gt;
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="Divider" />
 
 ## Tentang Aplikasi
 
-**Fhrydl Market (Android)** adalah aplikasi Android resmi yang tersinkron penuh dengan versi web **[fhrydl-market.vercel.app](https://www.google.com/search?q=https%3A%2F%2Ffhrydl-market.vercel.app)** — termasuk logo **FM** terbaru, animasi intro pembuka (`intro.webp`), tema neo-brutalist amber/hitam/cyan, serta seluruh aset dan halaman aplikasi.
+**Fhrydl Market (Android)** adalah aplikasi Android resmi yang tersinkron penuh dengan versi web **[fhrydl-market.vercel.app](https://fhrydl-market.vercel.app)** — termasuk logo **FM** terbaru, animasi intro pembuka (`intro.webp`), tema neo-brutalist amber/hitam/cyan, serta seluruh aset dan halaman aplikasi.
 
 Aplikasi ini dirancang ringan untuk memantau pasar **Forex, Emas, Crypto, Indeks, dan CFD** secara real-time, lengkap dengan analisa chart candlestick & sinyal AI, kalkulator risiko, kalender berita ekonomi, serta pemantauan akun MetaTrader 5.
 
@@ -67,10 +67,10 @@ Aplikasi ini dirancang ringan untuk memantau pasar **Forex, Emas, Crypto, Indeks
 
 ## Tautan
 
-- **Akses Web:** [fhrydl-market.vercel.app](https://www.google.com/search?q=https%3A%2F%2Ffhrydl-market.vercel.app)
+- **Akses Web:** [fhrydl-market.vercel.app](https://fhrydl-market.vercel.app)
 - **Repo Web:** [Fhrydl/Fhrydl-Market](https://github.com/Fhrydl/Fhrydl-Market)
-- **Download APK (`v1.2.0`):** [DOWNLOAD DISINI](https://www.google.com/search?q=https%3A%2F%2Fgithub.com%2FFhrydl%2FFhrydl-Market-Android%2Factions%2Fruns%2F52430118520%2Fartifacts%2F18106476653)
+- **Download APK (`v1.2.0`):** [DOWNLOAD DISINI](https://github.com/Fhrydl/Fhrydl-Market-Android/actions/runs/52430118520/artifacts/18106476653)
 
-&lt;div align=&quot;center&quot;&gt;
-  &lt;img width=&quot;100%&quot; src=&quot;https://capsule-render.vercel.app/api?type=waving&amp;color=0:85D3DF,45:F5A623,100:1E1E1E&amp;height=110&amp;section=footer&amp;animation=twinkling&quot; alt=&quot;Footer&quot; /&gt;
-&lt;/div&gt;
+<div align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:85D3DF,45:F5A623,100:1E1E1E&height=110&section=footer&animation=twinkling" alt="Footer" />
+</div>
